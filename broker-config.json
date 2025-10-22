@@ -1,0 +1,12 @@
+{
+  "dataDir": "./data",
+  "default": {
+    "partitions": 3,
+    "maxSegmentBytes": 5120,
+    "doFsync": false
+  },
+  "topics": {
+    "orders": { "partitions": 4 },
+    "logs": { "partitions": 2 }
+  }
+}

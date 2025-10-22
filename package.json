@@ -1,0 +1,14 @@
+{
+  "name": "kafka",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "buffer-crc32": "^1.0.0",
+    "crc": "^4.3.2"
+  }
+}
